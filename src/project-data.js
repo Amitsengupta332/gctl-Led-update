@@ -283,7 +283,7 @@ function initProjectsPage() {
     const classes = {
       billboard: "bg-[#ff7a1a]",
       outdoor: "bg-[#0068d9]",
-      indoor: "bg-[#0b8f6a]",
+      indoor: "bg-[#087454]",
       corporate: "bg-[#0068d9]",
       government: "bg-[#1f5fbf]",
       education: "bg-[#008fbd]",
@@ -443,9 +443,9 @@ function getProjectSystem(project) {
 
 function getBadgeClass(category) {
   const classes = {
-    billboard: "bg-[#ff9800]",
+    billboard: "bg-[#a84b00]",
     outdoor: "bg-[#0068d9]",
-    indoor: "bg-[#0b8f6a]",
+    indoor: "bg-[#087454]",
     corporate: "bg-[#0068d9]",
     government: "bg-[#1f5fbf]",
     education: "bg-[#008fbd]",

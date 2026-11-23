@@ -1955,7 +1955,8 @@ function initTestimonials() {
     dot.type = "button";
     dot.setAttribute("aria-label", `Go to review ${index + 1}`);
     dot.className =
-      "h-2 w-2 rounded-full bg-slate-400/70 transition-all duration-300 hover:bg-[#df1633]";
+      "flex h-6 w-6 items-center justify-center rounded-full transition-all duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#df1633]";
+    dot.innerHTML = '<span aria-hidden="true" class="block h-2 w-2 rounded-full bg-slate-400/70 transition-all duration-300"></span>';
 
     dot.addEventListener("click", () => {
       goToReview(index);
@@ -2024,9 +2025,10 @@ function initTestimonials() {
     dots.forEach((dot, index) => {
       const isActive = index === currentIndex;
 
-      dot.className = isActive
-        ? "h-2 w-5 rounded-full bg-[#df1633] transition-all duration-300"
-        : "h-2 w-2 rounded-full bg-slate-400/70 transition-all duration-300 hover:bg-[#df1633]";
+      const visualDot = dot.firstElementChild;
+      visualDot.className = isActive
+        ? "block h-2 w-5 rounded-full bg-[#df1633] transition-all duration-300"
+        : "block h-2 w-2 rounded-full bg-slate-400/70 transition-all duration-300";
 
       dot.setAttribute("aria-current", isActive ? "true" : "false");
     });

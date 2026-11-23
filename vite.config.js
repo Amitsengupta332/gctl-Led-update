@@ -9,6 +9,7 @@ import {
 import {
   existsSync,
   readdirSync,
+  readFileSync,
 } from "node:fs";
 
 /* =========================================================
@@ -222,6 +223,46 @@ function cleanRoutes() {
 
 
 /* =========================================================
+   HOMEPAGE LCP: inline existing navbar + hero templates at
+   build/dev time. No extra fetch or JS required to show them.
+   Source-of-truth stays in public/components/*.html.
+========================================================= */
+function inlineHomepageCriticalHtml() {
+  const rootDir = process.cwd();
+  const replacements = [
+    {
+      file: "navbar.html",
+      placeholder: /<div\s+data-component="\/components\/navbar\.html"\s+data-critical="true"\s+class="[^"]*"\s*>\s*<\/div>/,
+    },
+    {
+      file: "hero.html",
+      placeholder: /<div\s+data-component="\/components\/hero\.html"\s+data-critical="true"\s+class="[^"]*"\s*>\s*<\/div>/,
+    },
+  ];
+
+  return {
+    name: "inline-homepage-critical-html",
+    enforce: "pre",
+    transformIndexHtml(html, context) {
+      const route = (context?.path || "").split("?")[0];
+      if (route !== "/index.html" && route !== "/") return html;
+
+      let output = html;
+      for (const { file, placeholder } of replacements) {
+        const htmlFragment = readFileSync(
+          resolve(rootDir, "public", "components", file),
+          "utf8",
+        );
+        if (placeholder.test(output)) {
+          output = output.replace(placeholder, htmlFragment);
+        }
+      }
+      return output;
+    },
+  };
+}
+
+/* =========================================================
    VITE CONFIG
 ========================================================= */
 
@@ -233,6 +274,7 @@ export default defineConfig({
 
   plugins: [
     tailwindcss(),
+    inlineHomepageCriticalHtml(),
     cleanRoutes(),
   ],
 
