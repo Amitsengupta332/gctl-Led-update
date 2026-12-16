@@ -3,7 +3,7 @@
 =========================================================== -->
 <section
     id="hero"
-    class="relative overflow-hidden pt-8 pb-12 sm:pt-12 sm:pb-16 lg:pt-20 lg:pb-32 bg-linear-to-b from-white via-slate-50 to-blue-50"
+    class="relative overflow-hidden pt-8 pb-12 sm:pt-10 sm:pb-14 lg:pt-10 lg:pb-22 bg-linear-to-b from-white via-slate-50 to-blue-50"
     aria-labelledby="hero-title">
 
     <!-- Background Glow -->
@@ -18,14 +18,14 @@
     <!-- ===========================
          Background Product Image
     ============================ -->
-    <div class="pointer-events-none absolute inset-0 hidden lg:block">
+    <div class="pointer-events-none absolute inset-0">
 
         <div class="relative max-w-7xl mx-auto h-full">
 
             <div class="absolute inset-y-0 right-0 w-full lg:w-[52%]">
 
                 <!-- Glow -->
-                <div class="absolute top-20 right-20 w-112.5 h-112.5 bg-blue-500/15 rounded-full blur-[120px]"></div>
+                <div class="absolute top-10 right-1/2 translate-x-1/2 lg:translate-x-0 lg:right-20 w-72 h-72 sm:w-96 sm:h-96 lg:w-112.5 lg:h-112.5 bg-blue-500/15 rounded-full blur-[120px]"></div>
 
                 <img
                 src="/dsdk-images/gctl-led-1.avif"
@@ -33,11 +33,11 @@
                 loading="eager"
                 fetchpriority="high"
                 decoding="async"
-                class="absolute right-0 top-12 lg:top-16 w-[70%] lg:w-full max-h-[650px] object-contain opacity-50 lg:opacity-100 animate-[float_6s_ease-in-out_infinite]"
+                class="absolute right-1/2 translate-x-1/2 lg:translate-x-0 lg:right-0 top-24 sm:top-20 lg:top-16 w-[84%] sm:w-[70%] lg:w-full max-h-[420px] sm:max-h-[520px] lg:max-h-[min(500px,calc(100%_-_5rem))] object-contain opacity-12 sm:opacity-15 lg:opacity-100 animate-[float_6s_ease-in-out_infinite]"
             >
 
                 <!-- Fade Layer -->
-                <div class="absolute inset-0 bg-linear-to-r from-white via-white/90 to-transparent"></div>
+                <div class="absolute inset-0 bg-linear-to-b lg:bg-linear-to-r from-white via-white/92 sm:via-white/82 to-transparent lg:from-white lg:via-white/90 lg:to-transparent"></div>
 
             </div>
 
@@ -50,89 +50,79 @@
     ============================ -->
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <div class="grid lg:grid-cols-12 gap-10 gap-y-5 items-center">
 
             <!-- ===================================
                     LEFT CONTENT
             ==================================== -->
-            <header class="lg:col-span-7 min-w-0">
-                <!-- H1 -->
+            <header class="lg:col-span-7 min-w-0 text-center lg:text-left">
+                <div
+                    data-aos="fade-up"
+                    data-aos-delay="50"
+                    class="inline-flex items-center gap-2 rounded-full border border-blue-500/20 bg-blue-500/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-wide text-blue-700 sm:text-xs">
+                    <span class="h-2 w-2 rounded-full bg-cyan-400 animate-pulse"></span>
+                    <span>Commercial Kiosk Display</span>
+                </div>
+
                 <h1
                     id="hero-title"
                     data-aos="fade-up"
                     data-aos-delay="100"
-                    class="mt-6 text-2xl sm:text-3xl lg:text-4xl xl:text-5xl font-black leading-tight text-slate-900"> 
-                    43" 4K Floor Standing
-
+                    class="mt-4 text-3xl sm:text-4xl lg:text-4xl xl:text-5xl font-black leading-tight text-slate-900">
+                    43&quot; 4K Floor Standing
                     <span class="block mt-2 text-transparent bg-clip-text bg-linear-to-r from-blue-600 via-cyan-500 to-blue-700">
-
                         Kiosk LCD Signage
-
                     </span>
-
                 </h1>
 
-                <!-- Description -->
                 <p
                     data-aos="fade-up"
                     data-aos-delay="200"
-                    class="mt-5 max-w-3xl text-base leading-7 text-slate-600 sm:mt-7 sm:text-lg sm:leading-8">
-
-                    The
-                    <strong>43" Floor Standing Kiosk LCD Display</strong>
-                    delivers stunning Ultra HD picture quality, Android-powered
-                    performance, high brightness, and reliable 24/7 operation.
-                    Designed for retail stores, shopping malls, airports, banks,
-                    hospitals, hotels, restaurants, showrooms, and corporate
-                    environments, it provides an exceptional digital advertising
-                    and information display solution.
-
+                    class="mx-auto mt-4 max-w-2xl text-sm leading-7 text-slate-600 sm:text-base sm:leading-8 lg:mx-0 lg:max-w-3xl lg:text-lg">
+                    4K resolution • Android-powered performance • High brightness • 24/7 operation for retail, malls, airports, banks, hospitals and corporate environments.
                 </p>
 
-                
-                <!-- Responsive mobile/tablet product preview (same asset as desktop) -->
-                <div class="relative mt-7 flex justify-center lg:hidden">
-                    <div aria-hidden="true" class="pointer-events-none absolute inset-4 rounded-full bg-sky-300/20 blur-3xl"></div>
-                    <img src="/dsdk-images/gctl-led-1.avif" alt="43 Inch 4K Floor Standing Kiosk LCD Digital Signage Display" loading="eager" decoding="async" class="relative h-auto w-full max-w-[340px] object-contain sm:max-w-[440px] md:max-w-[500px]" />
+                <div
+                    data-aos="fade-up"
+                    data-aos-delay="350"
+                    class="mx-auto mt-5 grid max-w-xl grid-cols-2 gap-3 text-left sm:mt-6 sm:gap-4 sm:grid-cols-4 lg:mx-0">
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-blue-500"></i>
+                        <span class="text-sm font-medium text-slate-700">4K UHD</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-blue-500"></i>
+                        <span class="text-sm font-medium text-slate-700">Android OS</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-blue-500"></i>
+                        <span class="text-sm font-medium text-slate-700">24/7 Ready</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i class="fas fa-check-circle text-blue-500"></i>
+                        <span class="text-sm font-medium text-slate-700">Commercial Use</span>
+                    </div>
                 </div>
 
-                <!-- =========================
-                     CTA Buttons
-                ========================== -->
                 <div
                     data-aos="fade-up"
                     data-aos-delay="550"
-                    class="mt-6 flex flex-col gap-3 sm:mt-9 sm:flex-row sm:flex-wrap sm:gap-4 lg:mt-12">
-
-                    <!-- Primary CTA -->
+                    class="mt-6 flex flex-col items-center justify-center gap-3 sm:mt-6 sm:flex-row sm:flex-wrap sm:justify-center sm:gap-4 sm:gap-y-3 lg:mt-6 lg:justify-start">
                     <a href="#contact"
-                       class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-linear-to-r from-blue-600 to-cyan-500 text-white font-bold shadow-xl hover:scale-105 hover:shadow-2xl transition duration-300">
-
+                       class="inline-flex w-full sm:w-auto items-center justify-center px-8 py-3.5 rounded-2xl bg-linear-to-r from-blue-600 to-cyan-500 text-white font-bold shadow-xl hover:scale-105 hover:shadow-2xl transition duration-300">
                         Get Free Quote
-
                     </a>
-
-                    <!-- Secondary CTA -->
                     <a href="#contact"
-                       class="inline-flex items-center justify-center px-8 py-4 rounded-2xl border-2 border-slate-300 bg-white font-semibold text-slate-700 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition duration-300">
-
+                       class="inline-flex w-full sm:w-auto items-center justify-center px-8 py-3.5 rounded-2xl border-2 border-slate-300 bg-white font-semibold text-slate-700 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition duration-300">
                         Free Consultation
-
                     </a>
-
-                    <!-- WhatsApp -->
                     <a href="https://wa.me/8801XXXXXXXXX"
                        target="_blank"
                        rel="noopener noreferrer"
-                       class="inline-flex items-center justify-center px-8 py-4 rounded-2xl bg-green-500 text-white font-bold hover:bg-green-600 transition duration-300">
-
+                       class="inline-flex w-full sm:w-auto items-center justify-center px-8 py-3.5 rounded-2xl bg-green-500 text-white font-bold hover:bg-green-600 transition duration-300">
                         WhatsApp Now
-
                     </a>
-
                 </div>
-
-
             </header>
 
             <!-- =========================

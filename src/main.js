@@ -1,4 +1,6 @@
 import Swiper from "swiper";
+import AOS from "aos";
+import "aos/dist/aos.css";
 
 import {
   Navigation,
@@ -56,6 +58,16 @@ async function loadSingleComponent(component) {
     }
 
     const html = await response.text();
+
+    // Match the production inlined navbar: keep the sticky header directly
+    // in the page flow, not trapped inside the short loading placeholder.
+    if (filePath === "/components/navbar.html") {
+      const template = document.createElement("template");
+      template.innerHTML = html;
+      component.replaceWith(template.content);
+      return;
+    }
+
     component.innerHTML = html;
 
     // Important: loaded component আবার query-তে না আসে
@@ -97,6 +109,8 @@ async function loadNormalComponents() {
 function loadNormalComponentsWhenIdle(callback) {
   const run = async () => {
     await loadNormalComponents();
+    // Initialize on the next frame, after route-specific renderers run.
+    requestAnimationFrame(initAOSAnimations);
     callback?.();
   };
 
@@ -107,16 +121,35 @@ function loadNormalComponentsWhenIdle(callback) {
   }
 }
 
-function initAOSAnimations() {
-  if (!window.AOS) return;
-
-  window.AOS.init({
-    duration: 700,
-    once: true,
-    offset: 80,
+// Shared AOS initialization for both dynamic and static product pages.
+let aosInitialized = false;
+let aosRefreshFrame = 0;
+function queueAOSRefresh() {
+  if (!aosInitialized || aosRefreshFrame) return;
+  aosRefreshFrame = requestAnimationFrame(() => {
+    aosRefreshFrame = 0;
+    AOS.refresh();
   });
-
-  window.AOS.refreshHard();
+}
+function initAOSAnimations() {
+  if (!document.querySelector("[data-aos]")) return;
+  if (!aosInitialized) {
+    AOS.init({
+      once: true,
+      duration: 1000,
+      offset: 80,
+      easing: "ease-out-cubic",
+      disable: () => window.matchMedia("(prefers-reduced-motion: reduce)").matches,
+    });
+    aosInitialized = true;
+    // Capture lazy-loaded image dimensions changing after component insertion.
+    document.addEventListener("load", (event) => {
+      if (event.target instanceof HTMLImageElement) queueAOSRefresh();
+    }, true);
+    document.fonts?.ready.then(queueAOSRefresh);
+  }
+  AOS.refreshHard();
+  queueAOSRefresh();
 }
 
 function initNavbar() {
@@ -2620,6 +2653,7 @@ function isProductDetailsRoute() {
 //   );
 // }
 function isCustomProductRoute() {
+  if (document.body.hasAttribute("data-custom-product-page")) return true;
   const currentPath = window.location.pathname;
 
   return navItems.some(
@@ -2780,7 +2814,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   loadNormalComponentsWhenIdle(() => {
 
-      initAOSAnimations();
     // -----------------------------------------
     // Normal components load হওয়ার পরে
     // নতুন Swiper component initialize করবে

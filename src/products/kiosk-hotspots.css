@@ -1,0 +1,39 @@
+/* Scoped to the new kiosk grids; no changes to card sizing, text or images. */
+.gctl-hotspot-grid { position: relative; }
+.gctl-hotspot-grid > .gctl-hotspot-overlay {
+  display: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 30;
+}
+@media (min-width: 1024px) {
+  .gctl-hotspot-grid.gctl-hotspot-ready > .gctl-hotspot-overlay { display: block; }
+  /* Keep original flex spacers, preventing any card layout shift. */
+  .gctl-hotspot-ready .gctl-hotspot-original { visibility: hidden !important; }
+}
+.gctl-hotspot-halo {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gctl-hotspot-halo-pulse 1.8s ease-in-out infinite;
+}
+.gctl-hotspot-dot {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gctl-hotspot-dot-pulse 1.8s ease-in-out infinite;
+}
+@keyframes gctl-hotspot-halo-pulse {
+  0%, 100% { transform: scale(1); opacity: .42; }
+  50% { transform: scale(2.6); opacity: 0; }
+}
+@keyframes gctl-hotspot-dot-pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .gctl-hotspot-halo, .gctl-hotspot-signal { display: none; }
+  .gctl-hotspot-dot { animation: none; }
+}

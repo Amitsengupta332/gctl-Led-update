@@ -242,6 +242,10 @@ function inlineHomepageCriticalHtml() {
 
   return {
     name: "inline-homepage-critical-html",
+    // Dev CSS is injected by main.js. Keep the placeholders until
+    // those styles load, otherwise raw navbar SVGs flash on first paint.
+    // Production Vite builds emit CSS links, so retain the LCP optimization.
+    apply: "build",
     enforce: "pre",
     transformIndexHtml(html, context) {
       const route = (context?.path || "").split("?")[0];

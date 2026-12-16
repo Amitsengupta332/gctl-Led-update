@@ -73,3 +73,533 @@ body {
   outline: 2px solid #ffffff;
   outline-offset: -1px;
 }
+
+/* Original animation definitions: renderHeroFeatureStyles */
+@keyframes gctlHeroFloat {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+
+        50% {
+          transform: translateY(-16px);
+        }
+      }
+
+      @keyframes gctlRingRotate {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @keyframes gctlPulseDot {
+        0%,
+        100% {
+          transform: translateY(-50%) scale(1);
+          box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.42);
+        }
+
+        50% {
+          transform: translateY(-50%) scale(1.18);
+          box-shadow: 0 0 0 9px rgba(14, 165, 233, 0);
+        }
+      }
+
+      @keyframes gctlSignalLeft {
+        0% {
+          left: 0;
+          opacity: 0;
+        }
+
+        12%,
+        88% {
+          opacity: 1;
+        }
+
+        100% {
+          left: calc(100% - 8px);
+          opacity: 0;
+        }
+      }
+
+      @keyframes gctlSignalRight {
+        0% {
+          right: 0;
+          opacity: 0;
+        }
+
+        12%,
+        88% {
+          opacity: 1;
+        }
+
+        100% {
+          right: calc(100% - 8px);
+          opacity: 0;
+        }
+      }
+
+      .gctl-hero-float {
+        animation: gctlHeroFloat 6s ease-in-out infinite;
+      }
+
+      .gctl-ring {
+        border-style: dashed;
+        animation: gctlRingRotate 18s linear infinite;
+      }
+
+      .gctl-ring-reverse {
+        animation-direction: reverse;
+        animation-duration: 14s;
+      }
+
+      .gctl-pulse-dot {
+        animation: gctlPulseDot 1.8s ease-in-out infinite;
+      }
+
+      .rotate-ring {
+  border-style: dashed;
+  animation: gctlRingRotate 18s linear infinite;
+}
+
+.pulse-dot {
+  animation: gctlPulseDot 1.8s ease-in-out infinite;
+}
+
+      .gctl-signal-left {
+        animation: gctlSignalLeft 2.4s linear infinite;
+      }
+
+      .gctl-signal-right {
+        animation: gctlSignalRight 2.4s linear infinite;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .gctl-hero-float,
+        .gctl-ring,
+        .gctl-pulse-dot,
+        .gctl-signal-left,
+        .gctl-signal-right {
+          animation: none !important;
+        }
+      }
+
+/* Original animation definitions: renderProductDetailsAnimationStyles */
+@keyframes product-gradient-shift {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 200% center;
+  }
+}
+
+@keyframes product-timeline-progress {
+  0% {
+    width: 0%;
+  }
+
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes product-moving-light {
+  0% {
+    left: 0%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+@keyframes product-timeline-dot-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 5px rgba(59, 130, 246, 0.14),
+      0 0 18px rgba(59, 130, 246, 0.35);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 11px rgba(59, 130, 246, 0),
+      0 0 28px rgba(59, 130, 246, 0.65);
+  }
+}
+
+@keyframes product-float-device {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+@keyframes product-ring-pulse {
+  0% {
+    transform: scale(0.8);
+    opacity: 0.9;
+  }
+
+  100% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@keyframes product-touch-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.45;
+  }
+
+  50% {
+    transform: scale(1.8);
+    opacity: 0;
+  }
+}
+
+@keyframes product-card-shine {
+  0% {
+    left: -140%;
+  }
+
+  45%,
+  100% {
+    left: 150%;
+  }
+}
+
+.product-gradient-text {
+  background-size: 200% auto;
+  animation: product-gradient-shift 5s linear infinite;
+}
+
+.product-timeline-progress {
+  width: 0;
+  animation: product-timeline-progress 12s linear infinite;
+}
+
+.product-moving-light {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ef4444;
+  transform: translate(-50%, -50%);
+  box-shadow:
+    0 0 0 7px rgba(239, 68, 68, 0.12),
+    0 0 24px rgba(239, 68, 68, 0.75);
+  animation: product-moving-light 12s linear infinite;
+}
+
+.product-timeline-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 10;
+  width: 20px;
+  height: 20px;
+  border: 4px solid #3b82f6;
+  border-radius: 9999px;
+  background: white;
+  transform: translate(-50%, -50%);
+  animation: product-timeline-dot-pulse 2s ease-in-out infinite;
+}
+
+.product-float-device {
+  animation: product-float-device 5s ease-in-out infinite;
+}
+
+.product-ring {
+  position: absolute;
+  inset: -8px;
+  border: 1px solid rgb(34 211 238);
+  border-radius: 9999px;
+  animation: product-ring-pulse 2s ease-out infinite;
+}
+
+.product-touch-point::before {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: 9999px;
+  background: rgba(34, 211, 238, 0.4);
+  animation: product-touch-pulse 1.8s ease-in-out infinite;
+}
+
+.product-wifi-ripple::before,
+.product-wifi-ripple::after {
+  content: "";
+  position: absolute;
+  inset: -7px;
+  border: 1px solid rgba(37, 99, 235, 0.55);
+  border-radius: 9999px;
+  animation: product-ring-pulse 2s ease-out infinite;
+}
+
+.product-wifi-ripple::after {
+  animation-delay: 0.8s;
+}
+
+.product-card-shine {
+  position: relative;
+  overflow: hidden;
+}
+
+.product-card-shine::before {
+  content: "";
+  position: absolute;
+  top: -30%;
+  left: -140%;
+  width: 45%;
+  height: 160%;
+  transform: rotate(18deg);
+  background: rgba(255, 255, 255, 0.35);
+  filter: blur(10px);
+  pointer-events: none;
+  animation: product-card-shine 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .product-gradient-text,
+  .product-timeline-progress,
+  .product-moving-light,
+  .product-timeline-dot,
+  .product-float-device,
+  .product-ring,
+  .product-touch-point::before,
+  .product-wifi-ripple::before,
+  .product-wifi-ripple::after,
+  .product-card-shine::before {
+    animation: none !important;
+  }
+}
+
+      @keyframes gradient {
+  0% {
+    background-position: 0% center;
+  }
+
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.timeline-progress {
+  position: absolute;
+  top: 50%;
+  left: 8.33%;
+  width: 83.33%;
+  height: 3px;
+  transform: translateY(-50%);
+  background: linear-gradient(
+    to right,
+    #ef4444,
+    #f87171,
+    #ef4444
+  );
+}
+
+.moving-light {
+  position: absolute;
+  top: 50%;
+  left: 8.33%;
+  z-index: 50;
+
+  width: 24px;
+  height: 24px;
+
+  border-radius: 9999px;
+
+  transform: translate(-50%, -50%);
+
+  background: #ffffff;
+
+  box-shadow:
+    0 0 10px #ef4444,
+    0 0 25px #ef4444,
+    0 0 50px #ef4444,
+    0 0 90px #ef4444;
+
+  animation: lightMove 30s infinite ease-in-out;
+}
+
+.timeline-dot {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 20;
+
+  width: 18px;
+  height: 18px;
+
+  border: 4px solid #ffffff;
+  border-radius: 9999px;
+
+  background: #ef4444;
+
+  transform: translate(-50%, -50%);
+
+  box-shadow:
+    0 0 10px rgba(239, 68, 68, 0.35);
+}
+
+.dot-1 {
+  animation: pulseDot 30s infinite;
+}
+
+.dot-2 {
+  animation: pulseDot 30s infinite;
+  animation-delay: 6s;
+}
+
+.dot-3 {
+  animation: pulseDot 30s infinite;
+  animation-delay: 12s;
+}
+
+.dot-4 {
+  animation: pulseDot 30s infinite;
+  animation-delay: 18s;
+}
+
+.dot-5 {
+  animation: pulseDot 30s infinite;
+  animation-delay: 24s;
+}
+
+.dot-6 {
+  animation: pulseDot 30s infinite;
+  animation-delay: 30s;
+}
+
+@keyframes pulseDot {
+  0% {
+    box-shadow:
+      0 0 0 0 rgba(239, 68, 68, 0.7);
+  }
+
+  2% {
+    box-shadow:
+      0 0 0 10px rgba(239, 68, 68, 0.25),
+      0 0 25px rgba(239, 68, 68, 0.7);
+  }
+
+  4% {
+    box-shadow:
+      0 0 0 18px rgba(239, 68, 68, 0);
+  }
+
+  6% {
+    box-shadow:
+      0 0 0 10px rgba(239, 68, 68, 0.25),
+      0 0 25px rgba(239, 68, 68, 0.7);
+  }
+
+  8% {
+    box-shadow:
+      0 0 0 18px rgba(239, 68, 68, 0);
+  }
+
+  10% {
+    box-shadow:
+      0 0 0 10px rgba(239, 68, 68, 0.25),
+      0 0 25px rgba(239, 68, 68, 0.7);
+  }
+
+  12% {
+    box-shadow:
+      0 0 0 18px rgba(239, 68, 68, 0);
+  }
+
+  100% {
+    box-shadow: none;
+  }
+}
+
+@keyframes lightMove {
+  0%,
+  12% {
+    left: 8.33%;
+  }
+
+  20% {
+    left: 25%;
+  }
+
+  20%,
+  32% {
+    left: 25%;
+  }
+
+  40% {
+    left: 41.66%;
+  }
+
+  40%,
+  52% {
+    left: 41.66%;
+  }
+
+  60% {
+    left: 58.33%;
+  }
+
+  60%,
+  72% {
+    left: 58.33%;
+  }
+
+  80% {
+    left: 75%;
+  }
+
+  80%,
+  92% {
+    left: 75%;
+  }
+
+  100% {
+    left: 91.66%;
+  }
+}
+
+/* Compatibility alias: same movement as original gctlHeroFloat. */
+@keyframes float {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+
+        50% {
+          transform: translateY(-16px);
+        }
+      }
+
+/* Tailwind v4 translate utility and original transform must not double-offset the timeline. */
+.timeline-progress { translate: none; }
+/* Keep the current responsive grid and its ring centers intact. */
+@media (max-width: 1023px) {
+  :is(#kiosk-feature-front, #kiosk-feature-back) [data-aos="fade-right"]:not(.aos-animate),
+  :is(#kiosk-feature-front, #kiosk-feature-back) [data-aos="fade-left"]:not(.aos-animate) {
+    transform: translate3d(0, 24px, 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .timeline-progress, .moving-light, .timeline-dot,
+  .rotate-ring, .pulse-dot, [class*="animate-[gradient_"], [class*="animate-[float_"] {
+    animation: none !important;
+  }
+  [data-aos] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+

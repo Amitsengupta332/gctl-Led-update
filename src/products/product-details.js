@@ -1,3 +1,4 @@
+import "./kiosk-hotspots.js";
 import { productSections } from "./product-sections-data.js";
 import { navItems } from "../data/nav-data.js";
  
