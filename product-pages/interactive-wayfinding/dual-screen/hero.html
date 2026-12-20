@@ -1,29 +1,51 @@
-<!-- ADD ONLY: Dual Screen Interactive Wayfinding Kiosk; original site styles are unchanged. -->
-<section id="wayfinding-hero" class="relative isolate overflow-hidden bg-[#071b39] text-white" aria-labelledby="new-product-title">
-  <div class="pointer-events-none absolute -top-32 right-0 h-[32rem] w-[32rem] rounded-full bg-blue-500/20 blur-3xl"></div>
-  <div class="pointer-events-none absolute -bottom-24 left-0 h-80 w-80 rounded-full bg-cyan-400/10 blur-3xl"></div>
-  <div class="relative mx-auto grid min-h-[550px] max-w-[1440px] items-center gap-12 px-5 py-16 sm:px-6 lg:grid-cols-2 lg:px-10 xl:px-16">
-    <div class="relative z-10">
-      <span class="inline-flex rounded-full border border-blue-300/25 bg-blue-400/10 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-blue-100">Interactive Wayfinding</span>
-      <h1 id="new-product-title" class="mt-6 text-3xl font-black leading-tight tracking-tight sm:text-4xl xl:text-5xl">Dual Screen Interactive Wayfinding Kiosk</h1>
-      <p class="mt-6 max-w-2xl text-base leading-8 text-slate-200 sm:text-lg">A dual-screen interactive wayfinding kiosk concept for visitor information, venue directories and on-site navigation. Screen configuration and supported software depend on the selected model.</p>
-      <div class="mt-9 flex flex-wrap gap-3">
-        <a href="/contact.html" class="inline-flex items-center justify-center rounded-xl bg-blue-600 px-7 py-3.5 text-sm font-bold text-white transition hover:bg-blue-500">Request a Quote <span class="ml-2" aria-hidden="true">→</span></a>
-        <a href="#wayfinding-specifications" class="inline-flex items-center justify-center rounded-xl border border-white/25 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white transition hover:bg-white/20">View Specifications</a>
+<section id="hero" data-product-intro aria-labelledby="hero-title" class="relative isolate overflow-hidden bg-[#04182b] text-white">
+    <figure class="pointer-events-none absolute inset-0 z-0 overflow-hidden bg-[#071e35]" data-aos="zoom-in" data-aos-duration="800">
+      <img src="/images/product/dual-screen-wayfinding-preview.avif" alt="Illustration of a wayfinding kiosk with two separate screens" width="960" height="720"
+        class="absolute -bottom-4 right-0 top-0 h-[calc(100%+1rem)] w-full object-contain object-[right_35%] lg:object-right lg:w-[72%] motion-safe:animate-[float_6s_ease-in-out_infinite]"
+        loading="eager" fetchpriority="high" decoding="async" />
+      <figcaption class="sr-only">Representative image</figcaption>
+    </figure>
+    <div aria-hidden="true" class="pointer-events-none absolute inset-0 z-10 bg-linear-to-t from-[#04182b] from-15% via-[#04182b]/90 to-[#04182b]/60 lg:bg-linear-to-r lg:from-30% lg:via-[#04182b]/85 lg:via-55% lg:to-[#04182b]/15"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute z-10 left-10 top-12 size-96 rounded-full bg-blue-500/15 blur-3xl motion-safe:animate-pulse"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute z-10 bottom-0 right-0 size-112.5 rounded-full bg-cyan-400/15 blur-3xl"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute z-10 left-12 top-40 size-5 rounded-full bg-blue-500/30 motion-safe:animate-bounce"></div>
+  <div aria-hidden="true" class="pointer-events-none absolute z-10 bottom-20 right-12 size-4 rounded-full bg-cyan-500/30 motion-safe:animate-ping"></div>
+
+  <div class="relative z-20 mx-auto flex min-h-0 max-w-7xl items-center px-4 py-10 sm:px-6 sm:py-12 lg:min-h-[min(34rem,85svh)] lg:px-8 lg:pb-20">
+    <header class="w-full min-w-0 max-w-[42rem] text-left">
+      <a href="/products/interactive-wayfinding.html" class="inline-flex items-center gap-2 rounded-full border border-sky-300/30 bg-sky-400/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wide text-cyan-200 hover:bg-sky-400/20" data-aos="fade-up" data-aos-delay="50">
+        <span aria-hidden="true" class="size-2 rounded-full bg-cyan-400 motion-safe:animate-pulse"></span>
+        Interactive Wayfinding
+      </a>
+      <h1 id="hero-title" class="mt-4 text-3xl font-black leading-tight tracking-tight text-white sm:text-4xl xl:text-5xl" data-aos="fade-up" data-aos-delay="100">
+        Dual Screen
+        <span class="mt-1 block text-cyan-300">Interactive Wayfinding Kiosk</span>
+      </h1>
+      <p class="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base lg:mx-0 lg:text-lg" data-aos="fade-up" data-aos-delay="200">
+        A dual-screen interactive wayfinding kiosk concept for visitor information, venue directories and on-site navigation. Screen configuration and supported software depend on the selected model.
+      </p>
+      <ul class="mx-auto mt-5 grid max-w-xl grid-cols-2 gap-x-4 gap-y-2 text-left text-sm font-medium text-slate-100 sm:grid-cols-3 lg:mx-0" data-aos="fade-up" data-aos-delay="300">
+          <li class="flex min-w-0 items-start gap-2">
+            <span aria-hidden="true" class="mt-0.5 shrink-0 text-cyan-300">✓</span>
+            <span>Dual-screen configuration</span>
+          </li>
+          <li class="flex min-w-0 items-start gap-2">
+            <span aria-hidden="true" class="mt-0.5 shrink-0 text-cyan-300">✓</span>
+            <span>Dual screen</span>
+          </li>
+      </ul>
+      <div class="mt-6 flex flex-wrap gap-3" data-aos="fade-up" data-aos-delay="400">
+        <a href="/contact.html" class="inline-flex w-full items-center justify-center rounded-2xl bg-linear-to-r from-blue-600 to-cyan-500 px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-blue-500/20 transition hover:scale-105 hover:shadow-xl sm:w-auto sm:text-base">Request a Quote</a>
+        <a href="#wayfinding-specifications" class="inline-flex w-full items-center justify-center rounded-2xl border border-white/50 bg-white/10 px-7 py-3.5 text-sm font-semibold text-slate-100 transition hover:border-blue-600 hover:text-cyan-300 sm:w-auto sm:text-base">View Specifications</a>
       </div>
-      <div class="mt-10 flex flex-wrap items-center gap-3 text-sm text-blue-100">
-        <span class="rounded-lg border border-white/15 px-3 py-2">Dual-screen configuration</span>
-        <span class="rounded-lg border border-white/15 px-3 py-2">Dual screen</span>
-      </div>
-    </div>
-    <div class="relative mx-auto w-full max-w-xl">
-      <div class="absolute inset-4 rounded-[2rem] bg-blue-500/20 blur-3xl"></div>
-      <div class="relative overflow-hidden rounded-[2rem] border border-white/15 bg-linear-to-br from-slate-800 to-[#071226] p-7 shadow-2xl sm:p-10">
-        <div class="relative mx-auto flex min-h-[300px] max-w-[430px] items-center justify-center overflow-hidden rounded-2xl border border-white/15 bg-linear-to-br from-[#0b3a78] via-[#12366e] to-cyan-700">
-          <div class="absolute inset-0 bg-contain bg-center bg-no-repeat" role="img" aria-label="Dual Screen Interactive Wayfinding Kiosk product image" style="background-image:url('/images/product/dual-screen-interactive-wayfinding-kiosk.jpg')"></div>
-          <span class="pointer-events-none absolute bottom-4 left-4 rounded-lg bg-slate-950/60 px-4 py-2 text-xs font-semibold text-white">Dual Screen Wayfinding</span>
-        </div>
-      </div>
-    </div>
+    </header>
+
   </div>
+
+  <a href="#product-overview" class="absolute bottom-4 left-1/2 z-20 hidden -translate-x-1/2 flex-col items-center lg:flex" aria-label="Explore product details">
+    <span class="text-xs uppercase tracking-wider text-slate-200">Explore Features &amp; Specs</span>
+    <span aria-hidden="true" class="mt-1 flex h-8 w-5 justify-center rounded-full border-2 border-slate-300 p-1">
+      <span class="h-2.5 w-1 rounded-full bg-cyan-300 motion-safe:animate-bounce"></span>
+    </span>
+  </a>
 </section>

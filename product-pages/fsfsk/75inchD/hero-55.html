@@ -2,7 +2,7 @@
  HERO SECTION (Full-Width, High Performance & SEO Ready)
 =========================================================== -->
 <section id="hero"
-    class="relative overflow-hidden min-h-screen flex items-center bg-gradient-to-b from-white via-slate-50 to-blue-50 py-16 lg:py-0"
+    class="relative overflow-hidden lg:min-h-120 flex items-center bg-gradient-to-b from-white via-slate-50 to-blue-50"
     aria-labelledby="hero-title">
 
     <!-- Background Glow Effects -->
@@ -24,7 +24,7 @@
             loading="eager"
             fetchpriority="high"
             decoding="async"
-            class="w-full h-full object-cover lg:object-contain object-right opacity-25 lg:opacity-100"
+            class="w-full h-full max-h-105 lg:max-h-125 object-cover lg:object-contain object-right opacity-25 lg:opacity-100 [@media(max-height:480px)]:max-h-[85svh]"
         >
         <!-- Fade Mask to keep text readable on smaller screens -->
         <div class="absolute inset-0 bg-linear-to-r from-white via-white/80 to-transparent lg:via-white/30"></div>
@@ -34,11 +34,11 @@
          Main Content
     ============================ -->
     <div class="relative z-10 w-full max-w-8xl mx-auto px-6 sm:px-10 lg:px-16 my-auto">
-        <div class="max-w-3xl lg:max-w-3xl xl:max-w-4xl py-12 lg:py-20">
+        <div class="max-w-3xl lg:max-w-3xl xl:max-w-4xl py-9 lg:pt-12 lg:pb-24">
 
            
             <h1 id="hero-title"
-                class="text-4xl sm:text-4xl lg:text-5xl xl:text-6xl font-black leading-[1.15] text-slate-900 tracking-tight"> 
+                class="text-3xl sm:text-4xl lg:text-4xl xl:text-5xl font-black leading-[1.15] text-slate-900 tracking-tight">
                 75" Full Screen 2K 4+32 GB 
                 <span class=" mt-2 text-transparent bg-clip-text bg-linear-to-r from-blue-600 via-sky-500 to-blue-700">
                     Floor Standing Kiosk Display
@@ -46,24 +46,24 @@
             </h1>
 
             <!-- Description -->
-            <p class="mt-6 sm:mt-8 text-base sm:text-lg lg:text-lg leading-relaxed text-slate-600 font-normal">
+            <p class="mt-4 text-base sm:text-lg lg:text-lg leading-relaxed text-slate-600 font-normal">
                 The 75" Full Screen 2K Floor Standing Kiosk delivers vibrant HD visuals with 4GB RAM and 32GB storage for smooth, 
                 high-impact digital advertising. Its sleek floor-standing design is ideal for malls, retail stores, showrooms, hotels, 
                 exhibitions, and public spaces, helping businesses attract attention and engage customers.
             </p>
 
             <!-- CTA Buttons -->
-            <div class="flex flex-wrap items-center gap-4 sm:gap-5 mt-8 sm:mt-10">
+            <div class="flex flex-wrap items-center gap-4 sm:gap-5 mt-6">
 
                 <!-- Primary CTA -->
                 <a href="/contact.html"
-                   class="inline-flex items-center justify-center px-7 py-4 sm:px-8 sm:py-4.5 rounded-2xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold text-base sm:text-lg shadow-xl shadow-blue-500/20 hover:scale-105 hover:shadow-2xl transition duration-300">
+                   class="inline-flex items-center justify-center px-7 py-3.5 sm:px-8 rounded-2xl bg-gradient-to-r from-blue-600 to-cyan-500 text-white font-bold text-sm sm:text-base shadow-xl shadow-blue-500/20 hover:scale-105 hover:shadow-2xl transition duration-300">
                     Get Commercial Quote
                 </a>
 
                 <!-- Secondary CTA -->
                 <a href="/contact.html"
-                   class="inline-flex items-center justify-center px-7 py-4 sm:px-8 sm:py-4.5 rounded-2xl border-2 border-slate-300 bg-white font-semibold text-base sm:text-lg text-slate-700 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition duration-300 shadow-sm">
+                   class="inline-flex items-center justify-center px-7 py-3.5 sm:px-8 rounded-2xl border-2 border-slate-300 bg-white font-semibold text-sm sm:text-base text-slate-700 hover:border-blue-600 hover:text-blue-600 hover:bg-blue-50 transition duration-300 shadow-sm">
                     Request Live Demo
                 </a>
 
@@ -71,7 +71,7 @@
                 <a href="/contact.html"
                    target="_blank"
                    rel="noopener noreferrer"
-                   class="inline-flex items-center justify-center px-7 py-4 sm:px-8 sm:py-4.5 rounded-2xl bg-green-500 text-white font-bold text-base sm:text-lg hover:bg-green-600 shadow-lg shadow-green-500/20 hover:scale-105 transition duration-300">
+                   class="inline-flex items-center justify-center px-7 py-3.5 sm:px-8 rounded-2xl bg-green-500 text-white font-bold text-sm sm:text-base hover:bg-green-600 shadow-lg shadow-green-500/20 hover:scale-105 transition duration-300">
                     Contact Our Team
                 </a>
             </div>

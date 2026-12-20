@@ -379,20 +379,23 @@ export const navItems = [
                     name: "32 Inch Touch Interactive Wayfinding Kiosk",
                     image: "/images/product/master-interactive-wayfinding.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/32-inch-touch-interactive-wayfinding-kiosk.html",
                   },
                   {
                     name: "43 Inch Touch Interactive Wayfinding Kiosk",
                     image: "/images/product/master-interactive-wayfinding.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/43-inch-touch-interactive-wayfinding-kiosk.html",
                   },
                   {
                     name: "55 Inch 4K Interactive Wayfinding Kiosk",
                     image: "/images/product/master-interactive-wayfinding.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/55-inch-4k-interactive-wayfinding-kiosk.html",
                   },
                   {
                     name: "Dual Screen Interactive Wayfinding Kiosk",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/product/dual-screen-wayfinding-preview.avif",
                     price: "Call for Price",
                     link: "/products/interactive-wayfinding/dual-screen-interactive-wayfinding-kiosk.html",
                   },
@@ -403,8 +406,9 @@ export const navItems = [
                 products: [
                   {
                     name: "Indoor Touchscreen Wayfinding Display",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/scenario-shopping-mall.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/indoor-touchscreen-wayfinding-display.html",
                   },
                   {
                     name: "Indoor Digital Directory Wayfinding Display",
@@ -414,8 +418,9 @@ export const navItems = [
                   },
                   {
                     name: "Indoor Wall Mount Wayfinding Display",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/product/master-wall-mount-android-display.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/indoor-wall-mount-wayfinding-display.html",
                   },
                   {
                     name: "Indoor Floor Standing Wayfinding Display",
@@ -430,23 +435,27 @@ export const navItems = [
                 products: [
                   {
                     name: "Mobile Wayfinding Application",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/product/mobile-wayfinding-preview.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/mobile-wayfinding-application.html",
                   },
                   {
                     name: "QR Code Mobile Wayfinding Solution",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/product/mobile-wayfinding-preview.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/qr-code-mobile-wayfinding-solution.html",
                   },
                   {
                     name: "Web Based Mobile Wayfinding Platform",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/product/mobile-wayfinding-preview.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/web-based-mobile-wayfinding-platform.html",
                   },
                   {
                     name: "Indoor Navigation Mobile Wayfinding System",
-                    image: "/images/product/master-interactive-wayfinding.avif",
+                    image: "/images/product/mobile-wayfinding-preview.avif",
                     price: "Call for Price",
+                    link: "/products/interactive-wayfinding/indoor-navigation-mobile-wayfinding-system.html",
                   },
                 ],
               },
@@ -513,13 +522,15 @@ export const navItems = [
                 products: [
                   {
                     name: "Video Wall Controller Processor Matrix Switching 4K",
-                    image: "/images/product/master-lcd-video-wall.avif",
+                    image: "/images/product/video-wall-controller-preview.avif",
                     price: "Call for Price",
+                    link: "/products/lcd-video-wall/video-wall-controller-processor-matrix-switching-4k.html",
                   },
                   {
                     name: "4K60 UHD Video Wall Controller 4 HDMI Supports 4 Inputs 9 Outputs",
-                    image: "/images/product/master-lcd-video-wall.avif",
+                    image: "/images/product/video-wall-controller-preview.avif",
                     price: "Call for Price",
+                    link: "/products/lcd-video-wall/4k60-uhd-video-wall-controller-4-hdmi-supports-4-inputs-9-outputs.html",
                   },
                 ],
               },

@@ -1,5 +1,6 @@
 import { defineConfig } from "vite";
 import tailwindcss from "@tailwindcss/vite";
+import { navItems } from "./src/data/nav-data.js";
 
 import {
   resolve,
@@ -222,6 +223,42 @@ function cleanRoutes() {
 }
 
 
+function copyDigitalSignageFragments() {
+  return {
+    name: "copy-digital-signage-fragments",
+    apply: "build",
+    buildStart() {
+      const root = process.cwd();
+      const digitalSignage = navItems.find((item) => item.label === "Digital Signage");
+      const products = digitalSignage.categories
+        .flatMap((category) => category.children)
+        .flatMap((category) => category.groups)
+        .flatMap((group) => group.products);
+      const fragments = new Set();
+
+      for (const { link } of products) {
+        if (!link?.startsWith("/products/")) continue;
+        const pagePath = resolve(root, link.slice(1));
+        this.addWatchFile(pagePath);
+        const html = readFileSync(pagePath, "utf8").replace(/<!--[\s\S]*?-->/g, "");
+        const componentPaths = html.matchAll(
+          /data-component=["']\/(product-pages\/[^"']+\.html)["']/g,
+        );
+        for (const [, fragment] of componentPaths) {
+          if (!existsSync(resolve(root, "public", fragment))) fragments.add(fragment);
+        }
+      }
+
+      // These fragments are fetched at runtime and live outside Vite's public directory.
+      for (const fileName of fragments) {
+        const sourcePath = resolve(root, fileName);
+        this.addWatchFile(sourcePath);
+        this.emitFile({ type: "asset", fileName, source: readFileSync(sourcePath) });
+      }
+    },
+  };
+}
+
 /* =========================================================
    HOMEPAGE LCP: inline existing navbar + hero templates at
    build/dev time. No extra fetch or JS required to show them.
@@ -279,6 +316,7 @@ export default defineConfig({
   plugins: [
     tailwindcss(),
     inlineHomepageCriticalHtml(),
+    copyDigitalSignageFragments(),
     cleanRoutes(),
   ],
 

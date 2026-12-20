@@ -2767,6 +2767,9 @@ document.addEventListener("DOMContentLoaded", async () => {
   renderNavbar();
   initNavbar();
   initSearchDropdown();
+  if (document.querySelector("main [data-product-intro]")) {
+    initAOSAnimations();
+  }
   // initHeroSlider();
   initSwipers();
 
